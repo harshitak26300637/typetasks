@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusBoard — Typed Task Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <span class="tag">TypeScript Powered</span>
+        <h1>FocusBoard</h1>
+      </div>
+      <span id="task-count" class="count-pill">0 tasks</span>
+    </header>
+
+    <form id="task-form" class="add-form" autocomplete="off">
+      <input
+        id="title"
+        type="text"
+        placeholder="Enter a new task..."
+        aria-label="Task title"
+        required
+      />
+      <button type="submit">Add</button>
+    </form>
+
+    <div class="filters" role="group" aria-label="Task filters">
+      <button type="button" class="filter-btn active" data-status="all">All</button>
+      <button type="button" class="filter-btn" data-status="todo">To Do</button>
+      <button type="button" class="filter-btn" data-status="in-progress">In Progress</button>
+      <button type="button" class="filter-btn" data-status="done">Done</button>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
